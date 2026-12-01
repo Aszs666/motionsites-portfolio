@@ -1,0 +1,8 @@
+name = "motionsites-portfolio"
+pages_build_output_dir = "dist"
+compatibility_date = "2025-01-01"
+
+# 绑定 Cloudflare R2 免费存储桶（10GB 内免费、0 流量费、无需购买任何服务器）
+[[r2_buckets]]
+binding = "PORTFOLIO_BUCKET"
+bucket_name = "portfolio-assets"
